@@ -1,49 +1,117 @@
-# cafe-liora
+# Cafe Liora
 
-This template should help get you started developing with Vue 3 in Vite.
+Cafe Liora は、街角のベーカリーカフェを想定したシングルページアプリケーションです。  
+落ち着いた色合い、写真を中心にしたレイアウト、モバイルでの操作性を意識して制作しています。
 
-## Recommended IDE Setup
+公開 URL: [https://kimpm78.github.io/cafe-liora/](https://kimpm78.github.io/cafe-liora/)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## コンセプト
 
-## Recommended Browser Setup
+サイト名は `Cafe Liora｜心ほどける、街角のカフェ`。  
+焼きたてのパン、丁寧に淹れたコーヒー、ゆっくり過ごせる空間を伝えるため、UI/UX とビジュアル表現を中心に構成しています。
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## ページ構成
 
-## Type Support for `.vue` Imports in TS
+- Hero
+- Concept
+- Menu
+- Gallery
+- Access
+- Contact
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## 主な実装内容
 
-## Customize configuration
+- Vue Router を使った SPA 構成
+- セクションスクロールとアクティブナビゲーション表示
+- モバイル用ハンバーガーメニュー
+- モバイル下部 CTA
+- メニューカテゴリーのフィルター UI
+- カード切り替えアニメーション
+- スクロール時のセクション表示アニメーション
+- Google Maps 埋め込み用の Access セクション
+- SCSS によるスタイル管理
+- Docker Compose による開発環境
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 使用技術
 
-## Project Setup
+- Vue 3
+- TypeScript
+- Vite
+- Vue Router
+- SCSS
+- lucide icons
+- Docker / Docker Compose
+
+## セットアップ
 
 ```sh
-bun install
+npm install
 ```
 
-### Compile and Hot-Reload for Development
+## 開発サーバー
 
 ```sh
-bun dev
+npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+ローカルでは以下の URL で確認できます。
+
+```text
+http://localhost:5173/
+```
+
+## Docker で起動
 
 ```sh
-bun run build
+docker compose up -d
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+停止する場合:
 
 ```sh
-bun lint
+docker compose down
 ```
-# cafe-liora
+
+## ビルド
+
+```sh
+npm run build
+```
+
+ビルドのみ実行する場合:
+
+```sh
+npm run build-only
+```
+
+## 型チェック
+
+```sh
+npm run type-check
+```
+
+## Lint / Format
+
+```sh
+npm run lint
+npm run format
+```
+
+## ディレクトリ構成
+
+```text
+src/
+  assets/
+    styles/
+  components/
+    layout/
+    sections/
+    ui/
+  router/
+  views/
+```
+
+## メモ
+
+Google Maps など外部サービスの API キーを利用する場合は、`.env` に設定してください。  
+`.env` は Git 管理対象外にしています。
