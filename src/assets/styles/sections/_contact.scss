@@ -1,0 +1,75 @@
+.contact {
+  background: #fffaf5;
+}
+
+.contact__panel {
+  padding: clamp(34px, 5vw, 68px);
+  background: var(--green);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.contact h2,
+.contact h3,
+.contact dt,
+.contact dd {
+  color: white;
+}
+
+.contact__title {
+  white-space: nowrap;
+}
+
+.contact p {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.contact dl {
+  display: grid;
+  gap: 18px;
+  margin: 34px 0 0;
+}
+
+.contact dt {
+  margin-bottom: 4px;
+  color: #e6b49d;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact dd {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+  padding: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 8px;
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
+  outline: none;
+  padding: 14px 15px;
+  resize: vertical;
+}

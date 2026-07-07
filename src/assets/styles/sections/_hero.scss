@@ -1,0 +1,60 @@
+.hero {
+  position: relative;
+  display: grid;
+  min-height: 720px;
+  place-items: center;
+  padding: 150px 24px 120px;
+  background:
+    linear-gradient(rgba(51, 31, 21, 0.38), rgba(51, 31, 21, 0.38)),
+    url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=2200&q=85')
+      center / cover;
+  color: white;
+  text-align: center;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 52%, rgba(255, 255, 255, 0.1), transparent 38%);
+}
+
+.hero__content {
+  position: relative;
+  width: min(850px, 100%);
+}
+
+.hero-reveal {
+  opacity: 0;
+  animation: heroFadeUp 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-reveal--1 {
+  animation-delay: 180ms;
+}
+
+.hero-reveal--2 {
+  animation-delay: 360ms;
+}
+
+.hero-reveal--3 {
+  animation-delay: 560ms;
+}
+
+.hero-reveal--4 {
+  animation-delay: 780ms;
+}
+.hero p {
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hero__actions {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 36px;
+}

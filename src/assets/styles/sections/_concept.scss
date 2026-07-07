@@ -1,0 +1,115 @@
+.concept,
+.menu,
+.access,
+.contact {
+  padding: clamp(84px, 10vw, 150px) clamp(22px, 6vw, 88px);
+}
+
+.section-grid,
+.access,
+.contact__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(44px, 8vw, 110px);
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.image-stack {
+  position: relative;
+  min-height: 470px;
+}
+
+.image-stack img {
+  box-shadow: var(--shadow);
+}
+
+.image-stack__main {
+  height: 420px;
+  border-radius: 18px;
+}
+
+.image-stack__small {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 45%;
+  height: 190px;
+  border: 10px solid var(--cream);
+  border-radius: 18px;
+}
+
+.copy-block {
+  max-width: 550px;
+}
+
+.copy-block p + p {
+  margin-top: 24px;
+}
+
+.craft {
+  max-width: 1240px;
+  margin: clamp(92px, 10vw, 150px) auto 0;
+}
+
+.section-heading,
+.gallery__intro {
+  max-width: 790px;
+  margin: 0 auto 58px;
+  text-align: center;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+.feature-list article {
+  min-height: 220px;
+  padding: 44px 34px;
+  background: var(--paper);
+  border: 1px solid rgba(156, 85, 66, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.is-visible .feature-list article,
+.is-visible .pick-card,
+.is-visible .menu-item,
+.is-visible .main-menu-card,
+.is-visible .gallery-grid figure {
+  animation: cardFadeUp 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.is-visible .feature-list article:nth-child(2),
+.is-visible .pick-card:nth-child(2),
+.is-visible .menu-item:nth-child(2),
+.is-visible .main-menu-card:nth-child(2),
+.is-visible .gallery-grid figure:nth-child(2) {
+  animation-delay: 90ms;
+}
+
+.is-visible .feature-list article:nth-child(3),
+.is-visible .menu-item:nth-child(3),
+.is-visible .main-menu-card:nth-child(3),
+.is-visible .gallery-grid figure:nth-child(3) {
+  animation-delay: 180ms;
+}
+
+.is-visible .gallery-grid figure:nth-child(4) {
+  animation-delay: 270ms;
+}
+
+.is-visible .gallery-grid figure:nth-child(5) {
+  animation-delay: 360ms;
+}
+
+.feature-icon {
+  display: block;
+  width: 38px;
+  height: 38px;
+  margin: 0 auto 24px;
+  color: var(--brown);
+}
